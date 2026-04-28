@@ -1,7 +1,7 @@
 ---
 name: "heroku-to-apg-migration"
 displayName: "Heroku to Aurora PostgreSQL Migration"
-description: "Migrate PostgreSQL databases from Heroku Postgres to Amazon Aurora PostgreSQL using AWS MAP Framework methodology — includes migration runbooks, connection configuration, and operational workflows."
+description: "Migrate PostgreSQL databases from Heroku Postgres to Amazon Aurora PostgreSQL using AWS MAP Framework methodology — includes IaC template generation (CDK, Terraform, CloudFormation), SSM-based remote execution, pg_dump/pg_restore and DMS migration paths, post-migration validation, and application cutover automation."
 keywords: ["heroku", "aurora", "postgresql", "postgres", "migration", "migrate", "database", "replicate", "replication", "dms", "pg_dump", "pg_restore", "aws", "rds", "transfer", "move database", "database migration", "heroku postgres", "copy database", "db migration", "cutover", "switchover", "move off heroku", "leave heroku", "heroku export", "import database", "restore aurora", "heroku to aws", "heroku to amazon", "migrate postgres", "database copy", "switch database"]
 author: "Rajesh Kumar Sabankar, Aidin Khosrowshahi"
 ---
@@ -395,8 +395,10 @@ Choose the path based on the connectivity method selected in Phase 1b:
 - Verify postgresql client tools installed on EC2: `which pg_restore`
 - Check Aurora SG allows inbound 5432 from EC2 SG
 
----
+## License and Support
 
-**MCP Server:** awslabs.postgres-mcp-server
+This power integrates with [awslabs.postgres-mcp-server](https://github.com/awslabs/mcp/tree/main/src/postgres-mcp-server), licensed under the [Apache-2.0 License](https://github.com/awslabs/mcp/blob/main/LICENSE).
 
-This power integrates with [awslabs.postgres-mcp-server](https://github.com/awslabs/mcp/tree/main/src/postgres-mcp-server) (Apache-2.0 license). This power does not collect any client-side telemetry.
+For issues, questions, or contributions, visit the [GitHub repository](https://github.com/awslabs/mcp/tree/main/src/postgres-mcp-server).
+
+This power does not collect any client-side telemetry.

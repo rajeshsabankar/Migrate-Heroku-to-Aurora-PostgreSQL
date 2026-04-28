@@ -7,7 +7,7 @@
         "--allow_write_query"
       ],
       "env": {
-        "FASTMCP_LOG_LEVEL": "ERROR"
+        "FASTMCP_LOG_LEVEL": "${FASTMCP_LOG_LEVEL}"
       },
       "disabled": false,
       "autoApprove": []
